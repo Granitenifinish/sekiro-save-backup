@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://granitenifinish.github.io/sekiro-save-backup/sitemap.xml
